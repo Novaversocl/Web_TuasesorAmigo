@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
+  <!-- bootstrap -->
+
+  <!-- Fuentes google Font --->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
+  
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+  <!-- Fuentes google Font -->
+  <script src="https://kit.fontawesome.com/95f827c94c.js" crossorigin="anonymous"></script>
+
+
+  <!-- Estilo propio css + whatsapp-->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jerfeson/floating-whatsapp@0310b4cd88e9e55dc637d1466670da26b645ae49/floating-wpp.min.css"> -->
+
+
+  <!-- jquery.min.js -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+
+  <!-- Enlazar JS Floating WhatsApp -->
+
+  <script src="assets/js/floating-wpp.min.js"></script>
+  <!-- <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/jerfeson/floating-whatsapp@0310b4cd88e9e55dc637d1466670da26b645ae49/floating-wpp.min.js"></script> -->
+
+  <!-- Formulario de Contacto con reCAPTCHA -->
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+
+  <title>tuasesoramigo.cl</title>
+  <style>
+    #testimonio-container {
+      position: fixed;
+      bottom: 20px;
+      left: 20px; /* Aquí cambio a left */
+      max-width: 180px; /* <-- aquí ajustas el ancho máximo */
+      display: none;
+      opacity: 0;
+      z-index: 1050;
+      cursor: default;
+    }
+  
+    @media (max-width: 576px) {
+      #testimonio-container {
+     position: fixed;
+      bottom: 10px;
+      left: 20px; /* Aquí cambio a left */
+      max-width: 130px; /* <-- aquí ajustas el ancho máximo */
+      display: none;
+      opacity: 0;
+      z-index: 1050;
+      cursor: default;
+      }
+    }
+  
+    /* Aseguramos que el texto esté alineado a la izquierda */
+    #testimonio-text {
+      text-align: left !important;
+      font-style: italic;
+      color: #212529;
+      /* color texto bootstrap dark */
+    }
+  
+    #testimonio-nombre {
+      text-align: left !important;
+      color: #6c757d;
+      /* texto muted bootstrap */
+      display: block;
+    }
+  </style>
+</head>
+
+
+<body class="">
+
+
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light py-0 fixed-top">
+    <!-- Contenedor fluido para máxima anchura -->
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand d-flex" href="#">
+        <!-- <img id="logo" class="logo" src="assets/img/logo_01.jpg" alt="" /> -->
+        <!-- <img id="logo" class="logo" src="assets/img/logo_01.jpg" alt="" style="border: none; padding: 0; box-shadow: none;" /> -->
+<img id="logo" src="assets/img/logo_01.jpg" alt="Logo" style="border: none; box-shadow: none; padding: 0; margin: 0; height: 50px; object-fit: contain;" />
+
+
+
+        <!-- <h2 class="ml-2 texto-logo py-2">tuasesoramigo.cl</h2> -->
+        <h2 class="ms-3 texto-logo py-2" style="color: black;">tuasesoramigo.cl</h2>
+      </a>
+
+<!-- <iframe src="https://srv6.sonicpanel.cl/cp/widgets/player/single/?p=8118" height="110" width="20%" scrolling="no" style="border:none;"></iframe> -->
+
+          <div class="d-flex flex-grow-1 justify-content-center align-items-center">
+            <i class="fas fa-user text-success"></i>
+            <span id="contador-online" class="ms-2 fw-bold">--</span>
+            <span class="badge bg-success rounded-circle p-1 ms-1" style="width:10px; height:10px; display:inline-block;"></span>
+            <small class="ms-2 text-muted">usuarios en línea</small>
+          </div>
+
+
+      <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#mi-historia">Mi Historia</a>
+          </li>
+        <li class="nav-item">
+       <a class="nav-link" href="#soluciones">Soluciones</a>
+      </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#servicios">Servicios</a>
+          </li>
+           <li class="nav-item">
+            <a class="nav-link" href="publicidad.html">Publicidad</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contacto">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+  <!-- <iframe src="https://srv6.sonicpanel.cl/cp/widgets/player/single/?p=8118" height="110" width="20%" scrolling="no"
+    style="border:none;"></iframe> -->
+    <section id="inicio">
+      <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/img/soluciones_integrales.png" class="d-block w-100" alt="..." />
+            <div class="carousel-caption d-sm-block fondoazul">
+              <span class="display-5 text-center">Soluciones Integrales</span>
+              <p>Ventas de servicios de mantención ,reparación y otros para el hogar</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="assets/img/radio_01.jpg" class="d-block w-100" alt="..." />
+
+            <div class="carousel-caption  d-sm-block fondoazul">
+              <span class="display-5 text-center">Publicidad Radial Online</span>
+              <p>Para Pymes y Emprendimientos</p>
+            </div>
+          </div>
+
+                    <div class="carousel-item">
+                        <img src="assets/img/conectividad_02.png" class="d-block w-100" alt="..." />
+                    
+                        <div class="carousel-caption  d-sm-block fondoazul">
+                            <span class="display-5 text-center">Servicios de Conectividad</span>
+                            <p>Ventas de planes hogar,internet fibra óptica,televisión</p>
+                        </div>
+                    </div>
+
+
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+<iframe src="https://srv6.sonicpanel.cl/cp/widgets/player/single/?p=8118" height="110" width="100%" scrolling="no"
+  style="border:none;"></iframe>
+    <div class="container mt-5" id="mi-historia">
+      <div class="h4 pb-2 mb-4 text-primary border-bottom border-primary text-center">
+        <span class="mt-5 text-center display-5">Video</span>
+      </div>
+    </div>
+
+
+
+
+    <figure class="container text-center ">
+      <blockquote class="blockquote text-justify">
+        <p>
+        Texto
+        </p>
+      </blockquote>
+
+      <figcaption class="blockquote-footer pt-1">
+        tuasesoramigo.cl <cite title="Source Title">2025</cite>
+      </figcaption>
+    </figure>
+
+
+
+
+    <div class="container mt-5 mb-2" id="soluciones">
+      <div class="h4 pb-2 mb-4 text-primary border-bottom border-primary text-center">
+        <span class="mt-5 text-center display-5">Soluciones Integrales Del Hogar</span>
+      </div>
+    </div>
+
+
+
+
+
+<!-- -------------------------------------------------------------------------------------- -->
+<style>
+    /* Elimina bordes y sombras predeterminadas */
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    .colorcard {
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    /* Sombra lateral derecha abajo en texto */
+    .sombra-lateral {
+        border: 0 !important;
+        box-shadow: -8px 0 15px -5px rgba(255, 255, 255, 0.5);
+        border-bottom-right-radius: 3rem !important;
+        background-color: #003366;
+        /* Ajusta al color que usas */
+    }
+
+    /* Sombra lateral izquierda arriba en imagen */
+    .sombra-lateral-izq {
+        border: 0 !important;
+        box-shadow: 8px 0 15px -5px rgba(255, 255, 255, 0.5);
+        border-top-left-radius: 2rem !important;
+        overflow: hidden;
+    }
+</style>
+
+<section class="d-flex justify-content-center pt-5 px-4 pb-2">
+    <div class="card mb-3" style="max-width: 1000px; max-height: 800px;">
+        <div class="row g-0 h-100">
+            <!-- Imagen con sombra y borde arriba a la izquierda -->
+            <div class="col-md-6 sombra-lateral-izq">
+                <img
+          src="assets/img/soluciones_01.jpg"
+          class="img-fluid w-100 h-100"
+          alt="..."
+          style="object-fit: cover; border-top-left-radius: 3rem;"
+        />
+            </div>
+
+            <!-- Texto con sombra y borde abajo a la derecha -->
+            <div class="col-md-6 colorcard text-white sombra-lateral">
+                <div class="card-body d-flex flex-column justify-content-between h-100">
+                    <span class="mt-5 text-center display-5 d-block">Servicios ofrecidos</span>
+
+                    <ul class="pt-4">
+                        <li>Pintura en general</li>
+                        <li>Gasfitería</li>
+                        <li>Instalación de cerámica</li>
+                        <li>Fabricación e instalación de rejas y protecciones de seguridad</li>
+                        <li>Ampliaciones</li>
+                        <li>Radieres y trabajos en hormigón</li>
+                        <li>Limpieza y mantenimiento de techos y canaletas</li>
+                        <li>Jardinería y Mantención</li>
+                        <li>Fabricación de muebles en línea plana para cocinas y clósets a medida</li>
+
+                    </ul>
+
+                    <div class="text-center pt-3">
+                        <button id="btnMasServicio01" class="btn btn-light text-dark fw-bold">
+              Quiero más información del servicio
+            </button>
+            <br><br>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ----------------------------------------------------------------------------------- -->
+
+
+
+
+
+<br>
+<br>
+    <div class="container mt-5 mb-2" id="servicios">
+      <div class="h4 pb-2 mb-4 text-primary border-bottom border-primary text-center">
+        <span class="mt-5 text-center display-5">Servicios</span>
+      </div>
+    </div>
+
+
+    <section class="mt-5">
+      <div class="row row-cols-1  row-cols-sm-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-0 justify-content-center">
+        <div class="col px-4 py-3">
+          <!-- Ajusta el espaciado horizontal -->
+          <div class="card h-100 colorcardservicios estilobordecardservicios ">
+            <img src="assets/img/Imagen_Costos2.jpg" class="img-fluid rounded-start w-100 h-100 " alt="...">
+
+            <!-- <img src="assets/img/Imagen_Kpi.png" class="card-img-top" alt="Descripción de la imagen" width="300" height="200" /> -->
+            <div class="card-body">
+              <h5 class="card-title">
+
+                Venta de Servicios
+              </h5>
+              <p class="card-text ">
+                Internet-Televisión-Portabilidad
+
+                    <!-- Botón agregado -->
+                    <div class="text-center pt-3">
+                      <button id="btnMasServicio02" class="btn btn-light text-dark fw-bold">
+                        Quiero más información del servicio
+                       </button>
+                    </div>
+                      <!-- Botón agregado -->
+              </p>
+            
+            </div>
+
+          
+
+
+          </div>
+        </div>
+
+        <div class="col px-4 py-3">
+          <!-- Ajusta el espaciado horizontal -->
+          <div class="card h-100 colorcardservicios estilobordecardservicios">
+            <img src="assets/img/Radio_chica.png" class="card-img-top img-fluid" alt="..." />
+            <div class="card-body">
+           
+
+              <h5 class="card-title">Publicidad Radial Online</h5>
+              <p class="card-text">
+             Para Pymes y Emprendimientos.
+                <!-- Botón agregado -->
+                <div class="text-center pt-3">
+                  <button id="btnMasServicio03" class="btn btn-light text-dark fw-bold">
+                                                Quiero más información del servicio
+                </button>
+                </div>
+                  <!-- Botón agregado -->
+
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    
+
+
+    <!-- Section: Design Block -->
+    <section class="py-5">
+      <!-- Jumbotron -->
+      <div class="px-4 py-5 px-md-5 text-center text-lg-start">
+        <div class="px-2 py-2 px-md-5 text-center text-lg-start">
+          <div class="h4 pb-2 mb-4 text-primary border-primary text-center">
+            <div class="" role="status">
+              <span class="visually-hidden">Loading...</span>
+            </div>
+
+            <span class="mt-5 text-center display-5">No tengo una discapacidad, tengo una habilidad diferente</span>
+
+          </div>
+
+            
+
+          
+
+              <!-- Imagen centrada debajo del texto -->
+      <div class="text-center mt-4">
+        <img src="assets/img/cuidado.gif" alt="Descripción" class="img-fluid" style="max-width: 300px;">
+      </div>
+
+          <div class="container">
+            <!-- <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" -->
+              <!-- aria-valuemin="0" aria-valuemax="100"> -->
+              <div class="" style="width: 75%"></div>
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+    <div class="h4 pb-2 mb-4 text-primary border-primary text-center">
+        <div class="" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+    
+      
+
+        <style>
+            .opacity-0 {
+                opacity: 0;
+            }
+        </style>
+
+            <div class="container mt-5 mb-2" id="servicios">
+      <div class="h4 pb-2 mb-4 text-primary border-bottom border-primary text-center">
+        <span class="mt-5 text-center display-5">Nuestros Clientes</span>
+      </div>
+    </div>
+    
+
+<div id="animateMe" class="h4 pb-2 mb-4 text-primary border-primary text-center opacity-0">
+  <span class="mt-5 d-block" style="font-size: 2rem;">Publicita tu negocio o emprendimiento</span>
+  <span class="mt-5 d-block" style="font-size: 1.5rem;">Sé parte de esta comunidad. ¡Confía en nosotros!</span>
+</div>
+
+
+<br>
+
+<!-- ------------------------------------------------------------------------------------------ -->
+<div class="container my-4">
+  <div id="brandsCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+    <div class="carousel-inner">
+
+      <!-- Primer grupo -->
+      <div class="carousel-item active">
+        <div class="row justify-content-center text-center g-3">
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/BC.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/HA.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/JP.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/MK.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/SM.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+        </div>
+      </div>
+
+      <!-- Segundo grupo -->
+      <div class="carousel-item">
+        <div class="row justify-content-center text-center g-3">
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/WA.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/SM.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/MK.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/JP.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+          <div class="col-6 col-sm-4 col-md-2">
+            <img src="assets/img/Empresas/HA.jpg" class="img-fluid rounded-circle" style="max-height: 150px;">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controles personalizados debajo -->
+    <div class="d-flex justify-content-center mt-4 gap-3">
+      <button class="btn-carousel-control" type="button" data-bs-target="#brandsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="btn-carousel-control" type="button" data-bs-target="#brandsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</div>
+<!-- ------------------------------------------------------------------------------------------ -->
+
+
+
+<!-- ------------------------------------------------------------------------------------------ -->
+
+
+
+
+<!-- <style>
+    @keyframes scroll {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+.slider-track img:hover {
+filter: brightness(1.3); 
+}
+    .slider-track {
+        display: flex;
+        gap: 1rem;
+        animation: scroll 30s linear infinite;
+        animation-delay: 1s;
+        width: max-content;
+        
+    }
+
+    .slider-track img {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+      
+       
+        transition: filter 0.3s ease;
+        filter: brightness(1);
+        }
+    }
+</style> -->
+<!-- 
+<div class="container my-5 overflow-hidden">
+    <div class="slider-track">
+      
+        <img src="assets/img/Empresas/BC.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/HA.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/JP.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/MK.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/SM.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+
+      
+        <img src="assets/img/Empresas/BC.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/HA.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/JP.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/MK.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/SM.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/BC.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/HA.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/JP.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/MK.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/SM.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/BC.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/HA.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/JP.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/MK.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+        <img src="assets/img/Empresas/SM.jpg" class="img-fluid rounded-circle" style="height: 100px;">
+    </div>
+</div> -->
+
+
+
+<!-- -------------------------------------------------------------------------------------------------- -->
+
+  <div id="testimonio-container" class="toast show bg-white shadow rounded border border-secondary">
+    <div class="toast-body">
+      <p id="testimonio-text" class="mb-1 fst-italic text-dark"></p>
+      <small id="testimonio-nombre" class="text-muted"></small>
+    </div>
+  </div>
+
+
+
+
+            <div class="container pt-5">
+              <div class="row gx-lg-5 align-items-center">
+                <div class="container mt-5 mb-2">
+                  <div class="h4 pb-2 mb-4 text-primary border-bottom border-primary text-center">
+
+                    <span class="mt-5 text-center display-5" id="contacto">Contacto</span>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 mb-5 mb-lg-0 pt-2 fs-5">
+                  <p style="color: hsl(217, 10%, 50.8%)">
+                    ¿Listo para conectarte? ¡Estamos aquí para ti! Encuéntranos en
+                    WhatsApp o completa nuestro formulario de contacto.
+                    Te responderemos rápidamente. También puedes llamarnos al
+                    +56974901311 o al email contacto@tuasesoramigo.cl
+                  </p>
+
+
+
+                  <div class="redes-sociales">
+
+
+                    <!-- Agrega más enlaces y iconos según tus necesidades -->
+                  </div>
+                </div>
+
+                <div class="col-lg-6 mb-5 mb-lg-0 p-0">
+
+                  <div class="card">
+                    <div class="card-body py-5 px-md-5">
+
+
+                      <!-- <title >Formulario de Contacto</title> -->
+                      <style>
+                        #message-status {
+                          font-size: 1rem;
+                          margin-top: 20px;
+                          padding: 10px;
+                          /* background-color: #d4edda; */
+                          color: #0d6efd;
+                          /* border: 1px solid #c3e6cb; */
+                          border-radius: 4px;
+                          /* display: flex; */
+                          /* Usa display flex para centrar verticalmente */
+                          /* justify-content: center; */
+                          /* Centra horizontalmente */
+                          align-items: center;
+                          /* Centra verticalmente */
+                          text-align: center;
+                          /* Centra el texto dentro del contenedor */
+                        }
+                      </style>
+
+
+                      <form id="contact-form" class="form-horizontal">
+
+
+                        <div class="h4 pb-2 mb-4 text-center" style="color: hsl(217, 10%, 50.8%)">
+                          <span class="text-center display-5" id="contacto">
+                            <strong>Formulario</strong>
+                          </span>
+                        </div>
+
+                        <div class="row">
+
+
+
+                          <div class="col-md-6 mb-4">
+                            <div class="form-outline">
+                              <input type="text" id="name" name="nombre" class="form-control" placeholder="Nombre"
+                                required />
+                            </div>
+                          </div>
+
+
+                          <div class="col-md-6 mb-4">
+                            <div class="form-outline">
+                              <input type="text" id="last_name" name="apellido" class="form-control"
+                                placeholder="Apellido" required />
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="form-outline mb-4">
+                          <input type="email" id="email" name="email" class="form-control" placeholder="Email"
+                            required />
+                        </div>
+                        <div class="form-outline mb-4">
+                          <textarea id="message" name="mensaje" class="form-control pb-5" style="resize: none"
+                            placeholder="Mensaje" required></textarea>
+                        </div>
+
+                        <!-- Widget de reCAPTCHA -->
+
+                        <!-- <div class="g-recaptcha_2">
+
+                          <div class="g-recaptcha pb-2" data-sitekey="6Le38PQpAAAAAHCW6VuHbgsW0qzlxz2vvREkPb3A"></div>
+
+
+                        </div> -->
+
+
+
+                        <button type="submit" class="btn btn-primary btn-block mb-0">
+                          Enviar
+                        </button>
+                      </form>
+
+                      <div id="message-status"></div>
+
+
+
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Jumbotron -->
+    </section>
+    <!-- Section: Design Block -->
+
+    <div id="WABoton"></div>
+    <footer class="text-white pt-1 ColorfondoFooter">
+      <div class="ColorfondoFooter text-center pt-5 pb-2">
+        <p>Redes Sociales.</p>
+    
+        <!-- Redes sociales -->
+    <!-- Redes sociales con imágenes -->
+    <div class="mt-3">
+      <a href="https://instagram.com//tuasesoramigo542025" target="blank">
+        <img src="assets/img/insta-removebg-preview.png" alt="Instagram" width="30" class="mx-2">
+      </a>
+      <a href="https://www.tiktok.com/@tuasesoramigo98" target="blank">
+        <img src="assets/img/tiktok-removebg-preview.png" alt="TikTok" width="30" class="mx-2">
+      </a>
+      <a href="https://facebook.com/Pendiente" target="blank">
+        <img src="assets/img/face-removebg-preview2.png" alt="Facebook" width="30" class="mx-2">
+      </a>
+      <a href="https://youtube.com/@Tuasesoramigo" target="blank">
+        <img src="assets/img/youTube-logo.png" alt="YouTube" width="30" class="mx-2">
+      </a>
+    </div>
+  </div>
+    
+      <div class="ColorfondoFooter2 pt-3">
+        <p class="text-center">
+          Desarrollado por <a href="http://novaverso.cl" class="text-white">Novaverso</a> &copy; 2025. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+  </header>
+
+<!-- <script src="form.js" defer></script> -->
+<script src="assets/js/form_Sin_reCaptcha.js" defer></script>
+
+
+<!-- ---------------------WhatsApp flotante------------------------------------ -->
+<script>
+  jQuery(document).ready(function ($) {
+      // Agrega la clase 'fa-bounce' al botón de WhatsApp flotante
+      $('#WABoton').addClass('fa-bounce');
+
+      // Inicializa el botón de WhatsApp flotante
+      $('#WABoton').floatingWhatsApp({
+        phone: '+56974901311', // Número WhatsApp Business
+        popupMessage: 'Hola ¿Cómo podemos ayudarte?', // Mensaje pop up
+        message: "Hola tuasesoramigo, tengo una consulta...", // Mensaje por defecto
+        showPopup: true, // Habilita el pop up
+        headerTitle: 'WhatsApp Chat', // Título del header
+        headerColor: '#25D366', // Color del header
+        // buttonImage: '<img src="https://raw.githubusercontent.com/rafaelbotazini/floating-whatsapp/3d18b26d5c7d430a1ab0b664f8ca6b69014aed68/whatsapp.svg" />', // Icono WhatsApp
+        buttonImage: '<img src="assets/img/whatsapp.svg" />', // Icono WhatsApp
+
+        size: '72px', // Tamaño del icono
+        //backgroundColor: '#00000', // Color de fondo del botón
+        position: "right", // Posición del icono
+        // avatar: 'https://www.w3schools.com/howto/img_avatar.png', // URL imagen avatar
+        avatarName: 'John Doe', // Nombre del avatar
+        avatarRole: 'Soporte', // Rol del avatar
+        //autoOpenTimeout: 3000,
+        zIndex: '99999',
+      });
+
+      // Detiene la animación cuando el mouse está sobre el botón y mantiene la animación detenida
+      $('#WABoton').hover(
+        function () { // cuando el mouse entra en el botón
+          $(this).addClass('stop-animation'); // agregar la clase para detener la animación
+        },
+        function () { // cuando el mouse sale del botón
+          // No hacer nada para mantener la animación detenida incluso después de que el usuario retire el mouse
+        }
+      );
+
+      // Detiene la animación al hacer clic en la imagen
+      $('#WABoton').on('click', function () {
+        $(this).addClass('stop-animation'); // agregar la clase para detener la animación
+      });
+    });
+</script>
+
+<!-- ---------------------WhatsApp flotante------------------------------------ -->
+
+
+
+<!-- ---------------------WhatsApp mensajes------------------------------------ -->
+<script>
+function esDispositivoMovil() {
+return /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|WPDesktop/i.test(navigator.userAgent);
+}
+
+function enviarWhatsApp(idBoton) {
+const telefono = '56974901311';
+let mensaje = '';
+
+switch (idBoton) {
+case 'btnMasServicio01':
+mensaje = 'Hola Tuasesoramigo.cl quiero conocer más información acerca de los servicios integrales del hogar';
+break;
+case 'btnMasServicio02':
+mensaje = 'Hola Tuasesoramigo.cl quiero conocer más información acerca de los servicios de Internet-Televisión-Portabilidad';
+break;
+case 'btnMasServicio03':
+mensaje = 'Hola Tuasesoramigo.cl quiero conocer más información acerca de los servicios de Publicidad Radial Online';
+break;
+default:
+mensaje = 'Hola, tengo una consulta';
+}
+
+const mensajeUrl = encodeURIComponent(mensaje);
+
+let url = '';
+
+if (esDispositivoMovil()) {
+// En móvil abrir app nativa con wa.me
+url = `https://wa.me/${telefono}?text=${mensajeUrl}`;
+} else {
+// En PC abrir WhatsApp Web
+url = `https://web.whatsapp.com/send?phone=${telefono}&text=${mensajeUrl}`;
+}
+
+window.open(url, '_blank');
+}
+
+  document.getElementById('btnMasServicio01').addEventListener('click', () => enviarWhatsApp('btnMasServicio01'));
+  document.getElementById('btnMasServicio02').addEventListener('click', () => enviarWhatsApp('btnMasServicio02'));
+  document.getElementById('btnMasServicio03').addEventListener('click', () => enviarWhatsApp('btnMasServicio03'));
+</script>
+<!-- ---------------------WhatsApp mensajes------------------------------------ -->
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
+    integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
+    crossorigin="anonymous"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+
+<script>
+  (function simularUsuariosOnline() {
+  const rangosUsuarios = [
+  { desde: 0, hasta: 1, min: 1, max: 2 },
+  { desde: 1, hasta: 2, min: 2, max: 3 },
+  { desde: 2, hasta: 3, min: 2, max: 4 },
+  { desde: 3, hasta: 4, min: 4, max: 5 },
+  { desde: 4, hasta: 5, min: 4, max: 6 },
+  { desde: 5, hasta: 6, min: 5, max: 7 },
+  { desde: 6, hasta: 7, min: 7, max: 10 },
+  { desde: 7, hasta: 8, min: 20, max: 22 },
+  { desde: 8, hasta: 9, min: 22, max: 26 },
+  { desde: 9, hasta: 10, min: 26, max: 30 },
+  { desde: 10, hasta: 11, min: 30, max: 34 },
+  { desde: 11, hasta: 12, min: 34, max: 38 },
+  { desde: 12, hasta: 13, min: 38, max: 42 },
+  { desde: 13, hasta: 14, min: 42, max: 46 },
+  { desde: 14, hasta: 15, min: 46, max: 50 },
+  { desde: 15, hasta: 16, min: 50, max: 54 },
+  { desde: 16, hasta: 17, min: 54, max: 58 },
+  { desde: 17, hasta: 18, min: 45, max: 60 },
+  { desde: 18, hasta: 19, min: 35, max: 40 },
+  { desde: 19, hasta: 20, min: 30, max: 35 },
+  { desde: 20, hasta: 21, min: 25, max: 30 },
+  { desde: 21, hasta: 22, min: 20, max: 25 },
+  { desde: 22, hasta: 23, min: 10, max: 15 },
+  { desde: 23, hasta: 24, min: 5, max: 9 },
+  ];
+
+  function obtenerRangoUsuariosPorHora(hora) {
+    for (const rango of rangosUsuarios) {
+      if (rango.desde <= rango.hasta) {
+        if (hora >= rango.desde && hora < rango.hasta) {
+          return { min: rango.min, max: rango.max };
+        }
+      } else {
+        if (hora >= rango.desde || hora < rango.hasta) {
+          return { min: rango.min, max: rango.max };
+        }
+      }
+    }
+    return { min: 10, max: 20 };
+  }
+
+  function actualizar() {
+    const ahora = new Date();
+    const hora = ahora.getHours();
+    const rango = obtenerRangoUsuariosPorHora(hora);
+
+    let usuariosActuales = parseInt(localStorage.getItem('usuariosOnlineSim')) || 0;
+
+    if (usuariosActuales < rango.min || usuariosActuales > rango.max) {
+      usuariosActuales = Math.floor(Math.random() * (rango.max - rango.min + 1)) + rango.min;
+    } else {
+      const variacion = Math.floor(Math.random() * 5) - 2; // -2 a +2
+      usuariosActuales += variacion;
+      if (usuariosActuales < rango.min) usuariosActuales = rango.min;
+      if (usuariosActuales > rango.max) usuariosActuales = rango.max;
+    }
+
+    localStorage.setItem('usuariosOnlineSim', usuariosActuales);
+    const elem = document.getElementById('contador-online');
+    if (elem) elem.textContent = usuariosActuales;
+  }
+
+  actualizar();
+  setInterval(actualizar, 10000);
+})();
+</script>
+
+<script>
+  const testimonios = [
+  { nombre: "Carlos M.", mensaje: "Excelente trabajo de pintura, dejaron las paredes como nuevas." },
+  { nombre: "Verónica R.", mensaje: "La gasfitería fue rápida y eficiente, sin filtraciones." },
+  { nombre: "Javier L.", mensaje: "La instalación de cerámica quedó impecable, super recomendado." },
+  { nombre: "María S.", mensaje: "Fabricaron e instalaron las rejas a medida, muy buen diseño y seguridad." },
+  { nombre: "Eduardo G.", mensaje: "Realizaron la ampliación de mi casa con mucha profesionalidad." },
+  { nombre: "Natalia P.", mensaje: "Los radieres y hormigón quedaron perfectos, sin problemas después." },
+  { nombre: "Luis F.", mensaje: "Muy buen servicio en limpieza y mantención de techos y canaletas." },
+  { nombre: "Sofía D.", mensaje: "El trabajo de jardinería transformó completamente mi patio." },
+  { nombre: "Diego M.", mensaje: "Me fabricaron muebles en línea plana a medida, calidad insuperable." },
+  { nombre: "Ana C.", mensaje: "Todo el proceso fue profesional y respetaron los tiempos acordados." },
+  { nombre: "Pablo T.", mensaje: "La pintura fue muy prolija y con buen acabado." },
+  { nombre: "Claudia V.", mensaje: "El servicio de gasfitería solucionó todas las goteras en casa." },
+  { nombre: "Ricardo H.", mensaje: "La cerámica instalada tiene un acabado de primera calidad." },
+  { nombre: "Lorena J.", mensaje: "Las rejas instaladas me dan mucha tranquilidad y seguridad." },
+  { nombre: "Fernando K.", mensaje: "Ampliaron la cocina y quedó tal como lo quería, muy conforme." },
+  { nombre: "Isabel M.", mensaje: "Los radieres y hormigón fueron entregados en tiempo y forma." },
+  { nombre: "Mario R.", mensaje: "La limpieza de techos y canaletas evitó goteras en la temporada." },
+  { nombre: "Gabriela S.", mensaje: "El jardín quedó precioso, muy buen trabajo de jardinería." },
+  { nombre: "Oscar D.", mensaje: "Los muebles hechos a medida superaron mis expectativas." },
+  { nombre: "Paula N.", mensaje: "Muy recomendable, profesionales y cumplidores en cada servicio." }
+    ];
+
+    const container = document.getElementById("testimonio-container");
+    const text = document.getElementById("testimonio-text");
+    const nombre = document.getElementById("testimonio-nombre");
+
+    function fadeIn(element) {
+      element.style.display = "block";
+      element.style.opacity = 0;
+      let op = 0;
+      const timer = setInterval(() => {
+        if (op >= 1) clearInterval(timer);
+        element.style.opacity = op;
+        op += 0.1;
+      }, 50);
+    }
+
+    function fadeOut(element) {
+      let op = 1;
+      const timer = setInterval(() => {
+        if (op <= 0) {
+          clearInterval(timer);
+          element.style.display = "none";
+        }
+        element.style.opacity = op;
+        op -= 0.1;
+      }, 50);
+    }
+
+    function mostrarTestimonio() {
+      const random = testimonios[Math.floor(Math.random() * testimonios.length)];
+      text.textContent = `"${random.mensaje}"`;
+      nombre.textContent = `— ${random.nombre}`;
+
+      fadeIn(container);
+
+      setTimeout(() => {
+        fadeOut(container);
+      }, 5000); // visible 7 segundos
+    }
+
+    mostrarTestimonio();
+    //setInterval(mostrarTestimonio, Math.floor(Math.random() * 100000) + 15000);
+    setInterval(mostrarTestimonio, 60000); // 60000 ms = 1 minuto
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+    const element = document.getElementById('animateMe');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+          entry.target.classList.remove('opacity-0');
+          observer.unobserve(entry.target); // Solo animar una vez
+        }
+      });
+    }, { threshold: 0.1 });
+    observer.observe(element);
+  });
+</script>
+
+</body>
+
+</html>
